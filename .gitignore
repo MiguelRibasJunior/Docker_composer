@@ -1,0 +1,7 @@
+# Arquivos de ambiente sensíveis
+.env
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
+*.log
